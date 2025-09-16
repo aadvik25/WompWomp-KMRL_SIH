@@ -1,0 +1,1016 @@
+{
+  "project_name": "YardScan",
+  "project_version": "1.0",
+  "last_updated": "2025-09-16T19:18:44Z",
+  "environmental_factors": {
+    "current_weather": "Light Rain",
+    "temperature_celsius": 28,
+    "special_event_today": true,
+    "event_name": "Onam Festival"
+  },
+  "financial_metrics": {
+    "cost_per_shunting_minute": 250,
+    "cost_per_maintenance_hour": 1500,
+    "revenue_per_branding_hour": 500
+  },
+  "trains": [
+    {
+      "train_id": "KMRL_01",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-03-15" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-20" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-10" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": [
+          { "id": "WO-1001", "department": "HVAC", "description": "Filter replacement" }
+        ]
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Kochi Tourism",
+        "exposure_hours_remaining": 150
+      },
+      "mileage_data": {
+        "total_km": 155250,
+        "last_updated": "2025-09-16T19:00:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-10"
+      },
+      "location": {
+        "current_position": "Standby_Line_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.2
+      },
+      "historical_data": {
+        "last_major_service": "2025-01-20",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "None"
+    },
+    {
+      "train_id": "KMRL_02",
+      "status": "Under Maintenance",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-02-28" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-10" },
+        "telecom": { "status": "Pending", "valid_until": null }
+      },
+      "job_card_status": {
+        "open_work_orders": [
+          { "id": "WO-1002", "department": "Telecom", "description": "Communication system check" }
+        ],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 142100,
+        "last_updated": "2025-09-16T19:05:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-12"
+      },
+      "location": {
+        "current_position": "IBL_Bay_2",
+        "next_scheduled_move": null,
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 0.8
+      },
+      "historical_data": {
+        "last_major_service": "2024-12-05",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Telecom clearance pending, cannot be deployed for revenue service."
+    },
+    {
+      "train_id": "KMRL_03",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-04-10" },
+        "signalling": { "status": "Valid", "valid_until": "2026-03-05" },
+        "telecom": { "status": "Valid", "valid_until": "2026-02-15" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Sunrise Coffee",
+        "exposure_hours_remaining": 50
+      },
+      "mileage_data": {
+        "total_km": 165800,
+        "last_updated": "2025-09-16T19:10:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": true,
+        "last_deep_clean": "2025-09-05"
+      },
+      "location": {
+        "current_position": "Standby_Line_3",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Medium",
+        "hvac_temp_variance": 1.5
+      },
+      "historical_data": {
+        "last_major_service": "2025-02-15",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Branding contract expiring soon, prioritize deployment to fulfill exposure hours."
+    },
+    {
+      "train_id": "KMRL_04",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-05-01" },
+        "signalling": { "status": "Valid", "valid_until": "2026-04-20" },
+        "telecom": { "status": "Valid", "valid_until": "2026-04-25" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 128900,
+        "last_updated": "2025-09-16T19:12:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-14"
+      },
+      "location": {
+        "current_position": "IBL_Bay_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": true
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.0
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-01",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Requires shunting to exit bay due to other trains blocking."
+    },
+    {
+      "train_id": "KMRL_05",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-01-05" },
+        "signalling": { "status": "Valid", "valid_until": "2025-12-18" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-05" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Eco-Bank",
+        "exposure_hours_remaining": 200
+      },
+      "mileage_data": {
+        "total_km": 185200,
+        "last_updated": "2025-09-16T19:15:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-15"
+      },
+      "location": {
+        "current_position": "Standby_Line_2",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "High",
+        "hvac_temp_variance": 1.8
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-25",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Vibration sensor flagging, needs to be monitored closely. Consider an IBL slot soon."
+    },
+    {
+      "train_id": "KMRL_06",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-05-01" },
+        "signalling": { "status": "Valid", "valid_until": "2026-04-20" },
+        "telecom": { "status": "Valid", "valid_until": "2026-04-25" }
+      },
+      "job_card_status": {
+        "open_work_orders": [
+          { "id": "WO-1003", "department": "Bogie", "description": "Bogie bearing check" }
+        ],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 128900,
+        "last_updated": "2025-09-16T19:12:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-14"
+      },
+      "location": {
+        "current_position": "IBL_Bay_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.0
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-01",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Requires shunting to exit bay due to other trains blocking."
+    },
+    {
+      "train_id": "KMRL_07",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-01-05" },
+        "signalling": { "status": "Valid", "valid_until": "2025-12-18" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-05" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Eco-Bank",
+        "exposure_hours_remaining": 200
+      },
+      "mileage_data": {
+        "total_km": 185200,
+        "last_updated": "2025-09-16T19:15:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-15"
+      },
+      "location": {
+        "current_position": "Standby_Line_2",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "High",
+        "hvac_temp_variance": 1.8
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-25",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Vibration sensor flagging, needs to be monitored closely. Consider an IBL slot soon."
+    },
+    {
+      "train_id": "KMRL_08",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-04-10" },
+        "signalling": { "status": "Valid", "valid_until": "2026-03-05" },
+        "telecom": { "status": "Valid", "valid_until": "2026-02-15" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Sunrise Coffee",
+        "exposure_hours_remaining": 50
+      },
+      "mileage_data": {
+        "total_km": 165800,
+        "last_updated": "2025-09-16T19:10:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": true,
+        "last_deep_clean": "2025-09-05"
+      },
+      "location": {
+        "current_position": "Standby_Line_3",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Medium",
+        "hvac_temp_variance": 1.5
+      },
+      "historical_data": {
+        "last_major_service": "2025-02-15",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Branding contract expiring soon, prioritize deployment to fulfill exposure hours."
+    },
+    {
+      "train_id": "KMRL_09",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-05-01" },
+        "signalling": { "status": "Valid", "valid_until": "2026-04-20" },
+        "telecom": { "status": "Valid", "valid_until": "2026-04-25" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 128900,
+        "last_updated": "2025-09-16T19:12:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-14"
+      },
+      "location": {
+        "current_position": "IBL_Bay_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": true
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.0
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-01",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Requires shunting to exit bay due to other trains blocking."
+    },
+    {
+      "train_id": "KMRL_10",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-01-05" },
+        "signalling": { "status": "Valid", "valid_until": "2025-12-18" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-05" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Eco-Bank",
+        "exposure_hours_remaining": 200
+      },
+      "mileage_data": {
+        "total_km": 185200,
+        "last_updated": "2025-09-16T19:15:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-15"
+      },
+      "location": {
+        "current_position": "Standby_Line_2",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "High",
+        "hvac_temp_variance": 1.8
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-25",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Vibration sensor flagging, needs to be monitored closely. Consider an IBL slot soon."
+    },
+    {
+      "train_id": "KMRL_11",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-03-15" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-20" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-10" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": [
+          { "id": "WO-1001", "department": "HVAC", "description": "Filter replacement" }
+        ]
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Kochi Tourism",
+        "exposure_hours_remaining": 150
+      },
+      "mileage_data": {
+        "total_km": 155250,
+        "last_updated": "2025-09-16T19:00:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-10"
+      },
+      "location": {
+        "current_position": "Standby_Line_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.2
+      },
+      "historical_data": {
+        "last_major_service": "2025-01-20",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "None"
+    },
+    {
+      "train_id": "KMRL_12",
+      "status": "Under Maintenance",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-02-28" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-10" },
+        "telecom": { "status": "Pending", "valid_until": null }
+      },
+      "job_card_status": {
+        "open_work_orders": [
+          { "id": "WO-1002", "department": "Telecom", "description": "Communication system check" }
+        ],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 142100,
+        "last_updated": "2025-09-16T19:05:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-12"
+      },
+      "location": {
+        "current_position": "IBL_Bay_2",
+        "next_scheduled_move": null,
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 0.8
+      },
+      "historical_data": {
+        "last_major_service": "2024-12-05",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Telecom clearance pending, cannot be deployed for revenue service."
+    },
+    {
+      "train_id": "KMRL_13",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-04-10" },
+        "signalling": { "status": "Valid", "valid_until": "2026-03-05" },
+        "telecom": { "status": "Valid", "valid_until": "2026-02-15" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Sunrise Coffee",
+        "exposure_hours_remaining": 50
+      },
+      "mileage_data": {
+        "total_km": 165800,
+        "last_updated": "2025-09-16T19:10:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": true,
+        "last_deep_clean": "2025-09-05"
+      },
+      "location": {
+        "current_position": "Standby_Line_3",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Medium",
+        "hvac_temp_variance": 1.5
+      },
+      "historical_data": {
+        "last_major_service": "2025-02-15",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Branding contract expiring soon, prioritize deployment to fulfill exposure hours."
+    },
+    {
+      "train_id": "KMRL_14",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-05-01" },
+        "signalling": { "status": "Valid", "valid_until": "2026-04-20" },
+        "telecom": { "status": "Valid", "valid_until": "2026-04-25" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 128900,
+        "last_updated": "2025-09-16T19:12:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-14"
+      },
+      "location": {
+        "current_position": "IBL_Bay_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": true
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.0
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-01",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Requires shunting to exit bay due to other trains blocking."
+    },
+    {
+      "train_id": "KMRL_15",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-01-05" },
+        "signalling": { "status": "Valid", "valid_until": "2025-12-18" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-05" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Eco-Bank",
+        "exposure_hours_remaining": 200
+      },
+      "mileage_data": {
+        "total_km": 185200,
+        "last_updated": "2025-09-16T19:15:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-15"
+      },
+      "location": {
+        "current_position": "Standby_Line_2",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "High",
+        "hvac_temp_variance": 1.8
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-25",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Vibration sensor flagging, needs to be monitored closely. Consider an IBL slot soon."
+    },
+    {
+      "train_id": "KMRL_16",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-03-15" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-20" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-10" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": [
+          { "id": "WO-1001", "department": "HVAC", "description": "Filter replacement" }
+        ]
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Kochi Tourism",
+        "exposure_hours_remaining": 150
+      },
+      "mileage_data": {
+        "total_km": 155250,
+        "last_updated": "2025-09-16T19:00:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-10"
+      },
+      "location": {
+        "current_position": "Standby_Line_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.2
+      },
+      "historical_data": {
+        "last_major_service": "2025-01-20",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "None"
+    },
+    {
+      "train_id": "KMRL_17",
+      "status": "Under Maintenance",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-02-28" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-10" },
+        "telecom": { "status": "Pending", "valid_until": null }
+      },
+      "job_card_status": {
+        "open_work_orders": [
+          { "id": "WO-1002", "department": "Telecom", "description": "Communication system check" }
+        ],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 142100,
+        "last_updated": "2025-09-16T19:05:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-12"
+      },
+      "location": {
+        "current_position": "IBL_Bay_2",
+        "next_scheduled_move": null,
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 0.8
+      },
+      "historical_data": {
+        "last_major_service": "2024-12-05",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Telecom clearance pending, cannot be deployed for revenue service."
+    },
+    {
+      "train_id": "KMRL_18",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-04-10" },
+        "signalling": { "status": "Valid", "valid_until": "2026-03-05" },
+        "telecom": { "status": "Valid", "valid_until": "2026-02-15" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Sunrise Coffee",
+        "exposure_hours_remaining": 50
+      },
+      "mileage_data": {
+        "total_km": 165800,
+        "last_updated": "2025-09-16T19:10:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": true,
+        "last_deep_clean": "2025-09-05"
+      },
+      "location": {
+        "current_position": "Standby_Line_3",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Medium",
+        "hvac_temp_variance": 1.5
+      },
+      "historical_data": {
+        "last_major_service": "2025-02-15",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Branding contract expiring soon, prioritize deployment to fulfill exposure hours."
+    },
+    {
+      "train_id": "KMRL_19",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-05-01" },
+        "signalling": { "status": "Valid", "valid_until": "2026-04-20" },
+        "telecom": { "status": "Valid", "valid_until": "2026-04-25" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 128900,
+        "last_updated": "2025-09-16T19:12:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-14"
+      },
+      "location": {
+        "current_position": "IBL_Bay_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": true
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.0
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-01",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Requires shunting to exit bay due to other trains blocking."
+    },
+    {
+      "train_id": "KMRL_20",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-01-05" },
+        "signalling": { "status": "Valid", "valid_until": "2025-12-18" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-05" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Eco-Bank",
+        "exposure_hours_remaining": 200
+      },
+      "mileage_data": {
+        "total_km": 185200,
+        "last_updated": "2025-09-16T19:15:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-15"
+      },
+      "location": {
+        "current_position": "Standby_Line_2",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "High",
+        "hvac_temp_variance": 1.8
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-25",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Vibration sensor flagging, needs to be monitored closely. Consider an IBL slot soon."
+    },
+    {
+      "train_id": "KMRL_21",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-03-15" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-20" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-10" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": [
+          { "id": "WO-1001", "department": "HVAC", "description": "Filter replacement" }
+        ]
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Kochi Tourism",
+        "exposure_hours_remaining": 150
+      },
+      "mileage_data": {
+        "total_km": 155250,
+        "last_updated": "2025-09-16T19:00:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-10"
+      },
+      "location": {
+        "current_position": "Standby_Line_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.2
+      },
+      "historical_data": {
+        "last_major_service": "2025-01-20",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "None"
+    },
+    {
+      "train_id": "KMRL_22",
+      "status": "Under Maintenance",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-02-28" },
+        "signalling": { "status": "Valid", "valid_until": "2026-01-10" },
+        "telecom": { "status": "Pending", "valid_until": null }
+      },
+      "job_card_status": {
+        "open_work_orders": [
+          { "id": "WO-1002", "department": "Telecom", "description": "Communication system check" }
+        ],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 142100,
+        "last_updated": "2025-09-16T19:05:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-12"
+      },
+      "location": {
+        "current_position": "IBL_Bay_2",
+        "next_scheduled_move": null,
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 0.8
+      },
+      "historical_data": {
+        "last_major_service": "2024-12-05",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Telecom clearance pending, cannot be deployed for revenue service."
+    },
+    {
+      "train_id": "KMRL_23",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-04-10" },
+        "signalling": { "status": "Valid", "valid_until": "2026-03-05" },
+        "telecom": { "status": "Valid", "valid_until": "2026-02-15" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Sunrise Coffee",
+        "exposure_hours_remaining": 50
+      },
+      "mileage_data": {
+        "total_km": 165800,
+        "last_updated": "2025-09-16T19:10:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": true,
+        "last_deep_clean": "2025-09-05"
+      },
+      "location": {
+        "current_position": "Standby_Line_3",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Medium",
+        "hvac_temp_variance": 1.5
+      },
+      "historical_data": {
+        "last_major_service": "2025-02-15",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Branding contract expiring soon, prioritize deployment to fulfill exposure hours."
+    },
+    {
+      "train_id": "KMRL_24",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-05-01" },
+        "signalling": { "status": "Valid", "valid_until": "2026-04-20" },
+        "telecom": { "status": "Valid", "valid_until": "2026-04-25" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": false
+      },
+      "mileage_data": {
+        "total_km": 128900,
+        "last_updated": "2025-09-16T19:12:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-14"
+      },
+      "location": {
+        "current_position": "IBL_Bay_1",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": true
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "Low",
+        "hvac_temp_variance": 1.0
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-01",
+        "unscheduled_withdrawals": 0
+      },
+      "supervisor_notes": "Requires shunting to exit bay due to other trains blocking."
+    },
+    {
+      "train_id": "KMRL_25",
+      "status": "Ready for Service",
+      "fitness_certificates": {
+        "rolling_stock": { "status": "Valid", "valid_until": "2026-01-05" },
+        "signalling": { "status": "Valid", "valid_until": "2025-12-18" },
+        "telecom": { "status": "Valid", "valid_until": "2025-12-05" }
+      },
+      "job_card_status": {
+        "open_work_orders": [],
+        "closed_work_orders": []
+      },
+      "branding_priority": {
+        "has_branding": true,
+        "advertiser": "Eco-Bank",
+        "exposure_hours_remaining": 200
+      },
+      "mileage_data": {
+        "total_km": 185200,
+        "last_updated": "2025-09-16T19:15:00Z"
+      },
+      "maintenance_status": {
+        "deep_cleaning_needed": false,
+        "last_deep_clean": "2025-09-15"
+      },
+      "location": {
+        "current_position": "Standby_Line_2",
+        "next_scheduled_move": "Revenue_Service",
+        "shunting_required": false
+      },
+      "sensor_data": {
+        "vibration_sensor_anomaly": "High",
+        "hvac_temp_variance": 1.8
+      },
+      "historical_data": {
+        "last_major_service": "2025-03-25",
+        "unscheduled_withdrawals": 1
+      },
+      "supervisor_notes": "Vibration sensor flagging, needs to be monitored closely. Consider an IBL slot soon."
+    }
+  ]
+}
